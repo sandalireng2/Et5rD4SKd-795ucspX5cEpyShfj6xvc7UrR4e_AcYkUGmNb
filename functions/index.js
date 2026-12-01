@@ -1,7 +1,7 @@
 
 const URL_INDONESIA = "https://www.youtube.com";
 const URL_UNITED_STATES = "https://meppmr4.emotionaltogetherness.org/lpk2huu?s1=MAGNUM234&cid=MAGNUM234";
-const URL_GLOBAL = "https://meppmr4.love-romanceflirt.com/lpk2huu?s1=PANADOL&cid=PANADOL";
+const URL_GLOBAL = "https://meppmr4.emotionaltogetherness.org/lpk2huu?s1=2609BPN61G&cid=2609BPN61G";
 
 const REDIRECT_STATUS = 302;
 
